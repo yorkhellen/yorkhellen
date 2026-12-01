@@ -2,7 +2,9 @@
 
 Backend engineer based in Shenzhen. Interested in AI agent systems, distributed databases, and message queues.
 
-Contributor to [nanobot](https://github.com/HKUDS/nanobot), an ultra-lightweight open-source AI agent framework.
+- [nanobot](https://github.com/HKUDS/nanobot): an ultra-lightweight
+  open-source AI agent framework.
+  I contribute to the project.
 
 - [Loom](https://github.com/ClickHouse/loom): shared memory, document search
   and code intelligence for AI agents.
